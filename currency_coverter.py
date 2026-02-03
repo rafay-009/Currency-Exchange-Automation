@@ -1,5 +1,7 @@
 import requests
 
+import utils.transport
+import utils.session
 API_KEY = "fca_live_h0zwUaSz3s2jO4OrNBaE8m6UyOwIwD61yTQeSMvB"
 
 BASE_URL = f"https://api.freecurrencyapi.com/v1/latest?apikey={API_KEY}"
